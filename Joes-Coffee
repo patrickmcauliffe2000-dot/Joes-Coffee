@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Joe's Coffee Co. — Local Cafe Demo</title>
+  <meta name="description" content="Demo website for a local coffee shop. Replace text, images, and colors to personalise." />
+  <style>
+    :root{
+      --bg:#fff; --muted:#6b7280; --accent:#b45309; --card:#f8f5f2; --radius:12px; --max:1100px;
+      --sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{font-family:var(--sans);line-height:1.45;margin:0;background:var(--bg);color:#111}
+    .wrap{max-width:var(--max);margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:52px;height:52px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#fb923c);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:18px}
+    nav{display:flex;gap:18px}
+    a{color:inherit;text-decoration:none}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:28px}
+    .hero .card{background:var(--card);padding:20px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(11,14,17,0.04)}
+    h1{margin:0 0 8px;font-size:34px}
+    p.lead{color:var(--muted);margin:0 0 16px}
+    .cta{display:inline-block;background:var(--accent);color:white;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600}
+    .hours{font-weight:600}
+    section{margin-top:28px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card-small{background:#fff;padding:16px;border-radius:10px;border:1px solid #eee}
+    .services ul{padding-left:18px}
+    footer{margin-top:36px;padding:18px 0;border-top:1px solid #eee;color:var(--muted)}
+    /* mobile */
+    @media (max-width:880px){.hero{grid-template-columns:1fr}.grid-3{grid-template-columns:1fr}.nav-toggle{display:block}.nav-desktop{display:none}} 
+    @media (min-width:881px){.nav-toggle{display:none}}
+    .map{height:200px;border-radius:10px;background:#e6e6e6;display:flex;align-items:center;justify-content:center;color:var(--muted)}
+    .testimonial{background:linear-gradient(180deg,#fff,#fff);padding:16px;border-radius:10px;border:1px solid #f1f1f1}
+    .small{font-size:14px;color:var(--muted)}
+    /* simple form styles */
+    form{display:grid;gap:8px}
+    input,textarea{padding:10px;border-radius:8px;border:1px solid #ddd;font-family:inherit}
+    button{padding:10px;border-radius:8px;border:0;background:var(--accent);color:white;font-weight:600}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">JC</div>
+        <div>
+          <div style="font-weight:700">Joe's Coffee Co.</div>
+          <div class="small">Artisan coffee • Cozy space</div>
+        </div>
+      </div>
+      <nav class="nav-desktop">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <div class="card">
+            <h1>Fresh coffee. Friendly faces.</h1>
+            <p class="lead">Welcome to Joe's — your neighbourhood destination for single-origin espresso, pastries, and chill vibes. Open daily.</p>
+            <p><a class="cta" href="#contact">Book a table</a> <span style="margin-left:8px" class="small">or call <strong>01234 567890</strong></span></p>
+            <div style="margin-top:14px" class="grid-3">
+              <div class="card-small">
+                <div style="font-weight:700">In-house Roasts</div>
+                <div class="small">Seasonal beans roasted weekly.</div>
+              </div>
+              <div class="card-small">
+                <div style="font-weight:700">Free Wi‑Fi</div>
+                <div class="small">Quiet corner seating for remote work.</div>
+              </div>
+              <div class="card-small">
+                <div style="font-weight:700">Pastries</div>
+                <div class="small">Freshly baked every morning.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside>
+          <div style="background:white;padding:18px;border-radius:12px;border:1px solid #f0f0f0">
+            <div style="font-weight:700">Today</div>
+            <div class="small">Open 7:00 — 18:00</div>
+            <hr style="margin:12px 0;border:none;border-top:1px dashed #eee">
+            <div class="hours">Featured: Flat White — £3.10</div>
+            <div style="margin-top:10px">
+              <a class="cta" href="#menu">See menu</a>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="about" class="services">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <h2 style="margin:0">About us</h2>
+          <div class="small">Family-run since 2018</div>
+        </div>
+        <p class="small">We source sustainably and aim to create a calm space for the community. Come by for coffee, pastry, and conversation.</p>
+
+        <div style="margin-top:12px" class="grid-3">
+          <div class="card-small"><strong>Open for takeout</strong><div class="small">Order ahead via phone</div></div>
+          <div class="card-small"><strong>Events</strong><div class="small">Small gatherings & tastings</div></div>
+          <div class="card-small"><strong>Gift cards</strong><div class="small">Perfect for locals</div></div>
+        </div>
+      </section>
+
+      <section id="menu">
+        <h2>Popular items</h2>
+        <div style="display:flex;gap:12px;overflow:auto;padding-bottom:6px">
+          <div style="min-width:220px;background:#fff;padding:12px;border-radius:10px;border:1px solid #f0f0f0">
+            <div style="font-weight:700">Flat White</div>
+            <div class="small">Espresso & silky milk — £3.10</div>
+          </div>
+          <div style="min-width:220px;background:#fff;padding:12px;border-radius:10px;border:1px solid #f0f0f0">
+            <div style="font-weight:700">Almond Croissant</div>
+            <div class="small">Buttery and fresh — £2.50</div>
+          </div>
+          <div style="min-width:220px;background:#fff;padding:12px;border-radius:10px;border:1px solid #f0f0f0">
+            <div style="font-weight:700">Cold Brew</div>
+            <div class="small">Smooth, 12-hr brewed — £3.50</div>
+          </div>
+        </div>
+      </section>
+
+      <section style="margin-top:20px">
+        <h2>Testimonials</h2>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+          <div class="testimonial">"Best coffee in town — friendly staff and lovely atmosphere." <div class="small" style="margin-top:8px">— Emma R.</div></div>
+          <div class="testimonial">"I work here a few times a week. Great Wi‑Fi and power sockets." <div class="small" style="margin-top:8px">— Marcus L.</div></div>
+        </div>
+      </section>
+
+      <section id="contact" style="margin-top:20px;display:grid;grid-template-columns:1fr 320px;gap:18px;align-items:start">
+        <div>
+          <h2>Contact & Location</h2>
+          <p class="small">123 High Street, YourTown — Open daily</p>
+          <div class="map" aria-hidden="true">[Map placeholder — replace with Google Maps embed]</div>
+          <p class="small" style="margin-top:8px">Email: hello@joescoffee.example — Phone: 01234 567890</p>
+        </div>
+        <aside>
+          <div style="background:#fff;padding:14px;border-radius:10px;border:1px solid #f0f0f0">
+            <div style="font-weight:700;margin-bottom:8px">Message us</div>
+            <form onsubmit="event.preventDefault();alert('This is a demo. To collect leads, replace the form action with your email or form service.');">
+              <input placeholder="Your name" required />
+              <input placeholder="Email or phone" required />
+              <textarea rows="4" placeholder="How can we help?" required></textarea>
+              <button>Send message</button>
+            </form>
+            <div class="small" style="margin-top:8px">Want this site for your business? Ask me for a free homepage mockup — I can make one in ~1 hour.</div>
+          </div>
+        </aside>
+      </section>
+
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div class="small">© Joe's Coffee Co. — Demo site</div>
+        <div class="small">Built by: Your Name — <a href="#">your-site.example</a></div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // tiny script: replace placeholder map with instructions in console
+    console.info('Demo site loaded. To turn the map into an embedded Google Map, replace the .map element innerHTML with an iframe from Google Maps.');
+  </script>
+</body>
+</html>
